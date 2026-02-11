@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import amazon_logo from "../../src/assets/images/amazon_logo.png";
-import LocationModal from "./LocationModal";
+import amazon_logo from "../../assets/images/amazon_logo.png";
+import LocationModal from "../../components/overlays/LocationModal";
 
 
 

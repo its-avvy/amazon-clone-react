@@ -1,13 +1,13 @@
-import ShopCard from "../components/ShopCard";
+import ShopCard from "../../components/ui/ShopCard";
 
-import box1 from "../../src/assets/images/box1_image.jpg";
-import box2 from "../../src/assets/images/box2_image.jpg";
-import box3 from "../../src/assets/images/box3_image.jpg";
-import box4 from "../../src/assets/images/box4_image.jpg";
-import box5 from "../../src/assets/images/box5_image.jpg";
-import box6 from "../../src/assets/images/box6_image.jpg";
-import box7 from "../../src/assets/images/box7_image.jpg";
-import box8 from "../../src/assets/images/box8_image.jpg";
+import box1 from "../../assets/images/box1_image.jpg";
+import box2 from "../../assets/images/box2_image.jpg";
+import box3 from "../../assets/images/box3_image.jpg";
+import box4 from "../../assets/images/box4_image.jpg";
+import box5 from "../../assets/images/box5_image.jpg";
+import box6 from "../../assets/images/box6_image.jpg";
+import box7 from "../../assets/images/box7_image.jpg";
+import box8 from "../../assets/images/box8_image.jpg";
 
 
 const shopData = [

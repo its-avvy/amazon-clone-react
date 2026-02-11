@@ -1,9 +1,9 @@
 import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
-import Header from "./components/Header";
-import Footer from "./components/Footer";
-import Hero from "./components/Hero";
-import Shop from "./components/Shop";
-import Signin from "./components/Signin";
+import Header from "./components/layout/Header";
+import Footer from "./components/layout/Footer";
+import Home from "./components/pages/Home";
+// import Shop from "./components/ui/Shop";
+import Signin from "./components/pages/Signin";
 
 function Layout() {
   const location = useLocation();
@@ -18,8 +18,8 @@ function Layout() {
           path="/"
           element={
             <>
-              <Hero />
-              <Shop />
+              <Home/>
+              {/* <Shop /> */}
             </>
           }
         />

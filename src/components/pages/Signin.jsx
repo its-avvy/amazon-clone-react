@@ -1,4 +1,4 @@
-import amazon_logo from "../assets/images/amazon_logo.png";
+import amazon_logo from "../../assets/images/amazon_logo.png";
 
 function SignIn() {
   return (

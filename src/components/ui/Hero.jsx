@@ -1,4 +1,4 @@
-import heroImg from "../assets/hero_image.jpg"
+import heroImg from "../../assets/hero_image.jpg"
 function Hero() {
   return (
     <div className="hero-section" style={{backgroundImage:`url(${heroImg})`}}>
